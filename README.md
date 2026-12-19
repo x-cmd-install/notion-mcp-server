@@ -14,12 +14,12 @@ x install notion-mcp-server
 
 ## Code insight
 
-Total: **13,740** lines of code across **35** files in the top 5 languages.
+Total: **13,875** lines of code across **37** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
 | Json | 8,213 | 0 | 0 | 4 |
-| TypeScript | 5,483 | 415 | 612 | 28 |
+| TypeScript | 5,618 | 431 | 632 | 30 |
 | JavaScript | 25 | 1 | 4 | 1 |
 | Dockerfile | 13 | 12 | 11 | 1 |
 | Yaml | 6 | 0 | 0 | 1 |
@@ -32,26 +32,26 @@ Total: **13,740** lines of code across **35** files in the top 5 languages.
 ## Release
 
 - **Latest**: `v2.1.0` (2026-01-31)
-- **Last commit**: 2026-12-10
+- **Last commit**: 2026-12-18
 
 ## Popularity
 
-- **Stars**: 4,755 · **Forks**: 658 · **Open issues**: 228 · **Contributors**: 38
+- **Stars**: 4,756 · **Forks**: 661 · **Open issues**: 229 · **Contributors**: 39
 
 ## Totals (cumulative)
 
-- **Releases**: 1 · **Merged PRs**: 48 · **Open PRs**: 55 · **Closed issues**: 64 · **Open issues**: 164 · **Commits**: 106
+- **Releases**: 1 · **Merged PRs**: 50 · **Open PRs**: 56 · **Closed issues**: 65 · **Open issues**: 164 · **Commits**: 108
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-18 | 0 | 1 | 5 | 1 | 3 | 1 |
-| last60d | 2026-10-19 | 0 | 4 | 13 | 2 | 11 | 5 |
-| 90d | 2026-09-19 | 0 | 5 | 16 | 3 | 13 | 5 |
-| last180d | 2026-06-21 | 0 | 8 | 29 | 5 | 25 | 12 |
-| 360d | 2025-12-23 | 1 | 25 | 50 | 19 | 94 | 35 |
-| last720d | 2024-12-28 | 1 | 48 | 55 | 64 | 164 | 106 |
+| 30d | 2026-11-19 | 0 | 3 | 5 | 1 | 3 | 3 |
+| last60d | 2026-10-20 | 0 | 6 | 14 | 1 | 12 | 7 |
+| 90d | 2026-09-20 | 0 | 6 | 17 | 3 | 14 | 7 |
+| last180d | 2026-06-22 | 0 | 9 | 30 | 5 | 26 | 14 |
+| 360d | 2025-12-24 | 1 | 25 | 51 | 19 | 95 | 37 |
+| last720d | 2024-12-29 | 1 | 50 | 56 | 65 | 164 | 108 |
 
 ## Improve this data
 
@@ -62,4 +62,4 @@ Install metadata for notion-mcp-server lives in the [x-cmd/install](https://gith
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261218.yml` · 2026-12-18T05:44:39Z._
+_Snapshot: `data/card/261219.yml` · 2026-12-19T05:33:41Z._
