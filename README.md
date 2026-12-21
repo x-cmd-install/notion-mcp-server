@@ -36,7 +36,7 @@ Total: **13,875** lines of code across **37** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 4,756 · **Forks**: 661 · **Open issues**: 229 · **Contributors**: 39
+- **Stars**: 4,757 · **Forks**: 661 · **Open issues**: 229 · **Contributors**: 39
 
 ## Totals (cumulative)
 
@@ -46,12 +46,12 @@ Total: **13,875** lines of code across **37** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-20 | 0 | 3 | 5 | 1 | 3 | 3 |
-| last60d | 2026-10-21 | 0 | 6 | 14 | 1 | 11 | 7 |
-| 90d | 2026-09-21 | 0 | 6 | 17 | 3 | 14 | 7 |
-| last180d | 2026-06-23 | 0 | 9 | 30 | 5 | 26 | 14 |
-| 360d | 2025-12-25 | 1 | 25 | 51 | 19 | 95 | 37 |
-| last720d | 2024-12-30 | 1 | 50 | 56 | 65 | 164 | 108 |
+| 30d | 2026-11-21 | 0 | 3 | 5 | 1 | 2 | 3 |
+| last60d | 2026-10-22 | 0 | 6 | 14 | 1 | 10 | 5 |
+| 90d | 2026-09-22 | 0 | 6 | 17 | 3 | 14 | 7 |
+| last180d | 2026-06-24 | 0 | 9 | 30 | 5 | 26 | 14 |
+| 360d | 2025-12-26 | 1 | 25 | 51 | 19 | 95 | 36 |
+| last720d | 2024-12-31 | 1 | 50 | 56 | 65 | 164 | 108 |
 
 ## Improve this data
 
@@ -62,4 +62,4 @@ Install metadata for notion-mcp-server lives in the [x-cmd/install](https://gith
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261220.yml` · 2026-12-20T05:27:55Z._
+_Snapshot: `data/card/261221.yml` · 2026-12-21T06:02:40Z._
